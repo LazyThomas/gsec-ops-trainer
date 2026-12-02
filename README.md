@@ -12,6 +12,10 @@ Independent, offline-capable study PWA for the existing `LazyThomas/gsec-ops-tra
 
 This is a substantial first expansion, **not the requested eventual 900–1,500-item bank and not exhaustive coverage**. `data/expansion-plan.json` plans growth toward 1,200 standard items (200 per section). Planned slots are separate from published content and never counted or shown as real questions.
 
+## Terminal labs (companion tool)
+
+`terminal-labs/` holds a separate single-file app with 26 simulated terminal labs and 382 original questions. See `terminal-labs/README.md`. It does not touch the main trainer's data or service worker.
+
 ## Coverage
 
 | Section | Standard items | Study focus |

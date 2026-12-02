@@ -1,0 +1,30 @@
+const LABS=[
+ {id:'tcpdump',title:'Read a capture with tcpdump',area:'Network',ref:'SEC401 Book 1 skill',build:lab_tcpdump},
+ {id:'tshark',title:'Analyze traffic in Wireshark (tshark)',area:'Network',ref:'SEC401 Book 1 skill',build:lab_tshark},
+ {id:'vpc',title:'Query AWS VPC flow logs',area:'Cloud',ref:'SEC401 Book 1 skill',build:lab_vpc},
+ {id:'passwords',title:'Audit passwords with a wordlist',area:'Identity',ref:'SEC401 Book 2 skill',build:lab_passwords},
+ {id:'dlp',title:'Find sensitive data (DLP search)',area:'Data',ref:'SEC401 Book 2 skill',build:lab_dlp},
+ {id:'sqlite',title:'Recover messages from a phone backup',area:'Mobile',ref:'SEC401 Book 2 skill',build:lab_sqlite},
+ {id:'ndiff',title:'Compare Nmap scans with ndiff',area:'Network',ref:'SEC401 Book 3 skill',build:lab_ndiff},
+ {id:'binary',title:'Characterize a suspicious binary',area:'Malware',ref:'SEC401 Book 3 skill',build:lab_binary},
+ {id:'web',title:'Exploit a web app (curl)',area:'Web',ref:'SEC401 Book 3 skill',build:lab_web},
+ {id:'siem',title:'Hunt in SIEM logs',area:'Operations',ref:'SEC401 Book 3 skill',build:lab_siem},
+ {id:'hash',title:'Hashing and integrity checks',area:'Crypto',ref:'SEC401 Book 4 skill',build:lab_hash},
+ {id:'gpg',title:'Encrypt and decrypt with GPG',area:'Crypto',ref:'SEC401 Book 4 skill',build:lab_gpg},
+ {id:'snort',title:'Detect intrusions with Snort',area:'Network',ref:'SEC401 Book 4 skill',build:lab_snort},
+ {id:'procs',title:'Explore Windows processes',area:'Windows',ref:'SEC401 Book 5 skill',build:lab_procs},
+ {id:'acl',title:'Windows file permissions',area:'Windows',ref:'SEC401 Book 5 skill',build:lab_acl},
+ {id:'secedit',title:'Check policy with secedit',area:'Windows',ref:'SEC401 Book 5 skill',build:lab_secedit},
+ {id:'powershell',title:'PowerShell at speed and scale',area:'Windows',ref:'SEC401 Book 5 skill',build:lab_powershell},
+ {id:'perms',title:'Linux permissions',area:'Linux',ref:'SEC401 Book 6 skill',build:lab_perms},
+ {id:'docker',title:'Inspect containers',area:'Linux',ref:'SEC401 Book 6 skill',build:lab_docker},
+ {id:'auditd',title:'Audit with auditd',area:'Linux',ref:'SEC401 Book 6 skill',build:lab_auditd},
+ {id:'logrotate',title:'Log rotation and syslog',area:'Linux',ref:'SEC401 Book 6 skill',build:lab_logrotate},
+ {id:'airodump',title:'Read airodump-ng output',area:'Wireless',ref:'SEC401 Book 1 skill',build:lab_airodump}
+,
+ {id:'nmap',title:'Read Nmap scan results',area:'Network',ref:'SEC401 Book 3 skill',build:lab_nmap},
+ {id:'sshd',title:'Audit an SSH server config',area:'Linux',ref:'SEC401 Book 6 skill',build:lab_sshd},
+ {id:'cron',title:'Hunt for cron persistence',area:'Linux',ref:'SEC401 Book 6 skill',build:lab_cron},
+ {id:'iptables',title:'Firewall rules with iptables',area:'Network',ref:'SEC401 Book 1 skill',build:lab_iptables}
+];
+function createLab(def,seed){const L=def.build(mkR(seed));L.def=def;L.os=L.os||'linux';return L}
